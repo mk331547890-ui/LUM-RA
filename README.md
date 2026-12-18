@@ -101,15 +101,6 @@ cd Backend
 npm install
 ```
 
-### 4. Configure Environment Variables
-
-Create a `.env` file inside the Backend folder:
-
-```env
-PORT=5000
-MONGO_URI=your_mongodb_connection_string
-```
-
 ### 5. Start Backend Server
 
 ```bash
